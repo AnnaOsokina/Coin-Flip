@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@mysten/dapp-kit": "^0.19.11",
+    "@mysten/sui": "^1.45.2",
+    "@mysten/sui.js": "^0.54.1",
+    "@radix-ui/react-icons": "^1.3.2",
+    "@radix-ui/themes": "^3.2.1",
+    "@tanstack/react-query": "^5.90.12",
+    "react-toastify": "^11.0.5",
+    "transactions": "link:@mysten/sui.js/transactions"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3"
+  }
+}
